@@ -35,16 +35,16 @@ the algorithm  is tough...`
 ***
 `hmmmm
 cant understand why we using that 
-the array dosent have any values right !!!
-int averageArrayAvg=0;
-                        int averageArrayCnt=0;
-                        for (int i=0; i<averageArray.length; i++) {
-                                if (averageArray[i]>0) {
-                                        averageArrayAvg += averageArray[i];
-                                        averageArrayCnt++;
-                                }
-                        }
-`
+the array dosent have any values right !!!`
+
+    int averageArrayAvg=0;
+    int averageArrayCnt=0;
+    for (int i=0; i<averageArray.length; i++) {
+         if (averageArray[i]>0) {
+              averageArrayAvg += averageArray[i];
+              averageArrayCnt++;
+         }
+    }
 
 **Oct 4, 2012 Project Member #9 phishman3579**
 ***
