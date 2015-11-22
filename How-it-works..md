@@ -48,56 +48,56 @@ the array dosent have any values right !!!`
 
 **Oct 4, 2012 Project Member #9 phishman3579**
 ***
-`averageArray is updated each time you go through the code keeping the 4 latest averages.
+`averageArray is updated each time you go through the code keeping the 4 latest averages.`
 
-Initially:
-averageArray[0] = 0
-averageArray[1] = 0
-averageArray[2] = 0
-averageArray[3] = 0
-averageArray[4] = 0
+`Initially:`
+    averageArray[0] = 0
+    averageArray[1] = 0
+    averageArray[2] = 0
+    averageArray[3] = 0
+    averageArray[4] = 0
 
-First time through, let's say the average is 68
-averageArray[0] = 68
-averageArray[1] = 0
-averageArray[2] = 0
-averageArray[3] = 0
-averageArray[4] = 0
+`First time through, let's say the average is 68`
+    averageArray[0] = 68
+    averageArray[1] = 0
+    averageArray[2] = 0
+    averageArray[3] = 0
+    averageArray[4] = 0
 
-Second time through, let's say the average is 72
-averageArray[0] = 68
-averageArray[1] = 72
-averageArray[2] = 0
-averageArray[3] = 0
-averageArray[4] = 0
+`Second time through, let's say the average is 72`
+    averageArray[0] = 68
+    averageArray[1] = 72
+    averageArray[2] = 0
+    averageArray[3] = 0
+    averageArray[4] = 0
 
-Second time through, average is 65
-averageArray[0] = 68
-averageArray[1] = 72
-averageArray[2] = 65
-averageArray[3] = 0
-averageArray[4] = 0
+`Second time through, average is 65`
+    averageArray[0] = 68
+    averageArray[1] = 72
+    averageArray[2] = 65
+    averageArray[3] = 0
+    averageArray[4] = 0
 
-Third time through, the average is 71
-averageArray[0] = 68
-averageArray[1] = 72
-averageArray[2] = 65
-averageArray[3] = 71
-averageArray[4] = 0
+`Third time through, the average is 71`
+    averageArray[0] = 68
+    averageArray[1] = 72
+    averageArray[2] = 65
+    averageArray[3] = 71
+    averageArray[4] = 0
 
-Fourth time through, the average is 67
-averageArray[0] = 68
-averageArray[1] = 72
-averageArray[2] = 65
-averageArray[3] = 71
-averageArray[4] = 67
+`Fourth time through, the average is 67`
+    averageArray[0] = 68
+    averageArray[1] = 72
+    averageArray[2] = 65
+    averageArray[3] = 71
+    averageArray[4] = 67
 
-Fifth time through; the average is 69, so I use the zero-th index.
-averageArray[0] = 69
-averageArray[1] = 72
-averageArray[2] = 65
-averageArray[3] = 71
-averageArray[4] = 67`
+`Fifth time through; the average is 69, so I use the zero-th index.`
+    averageArray[0] = 69
+    averageArray[1] = 72
+    averageArray[2] = 65
+    averageArray[3] = 71
+    averageArray[4] = 67`
 
 **Oct 4, 2012 #10 the.ghost01800**
 ***
