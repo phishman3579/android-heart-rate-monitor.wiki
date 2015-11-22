@@ -173,7 +173,7 @@ It would be a good addition to the project if we can do that.
 **Jul 7, 2013 #22 PhedonRousou**
 ***
 For anyone interested, I figured out how to detect whether the user has his finger placed on the camera or not. 
-In the `imageProcessing.java`, in the `decodeYUV420SPtoRedAvg()` method, we calculate the average value of the pixels of the red color. Doing a small experiment, I found out that when the user has his finger placed on the camera lens, the average has a value of `>200`. In other case, the average value is <200.  thus, in the `HeartRateActivity` you can add an if statement after the call of the `decodeYUV420SPtoRedAvg()`, to find wether the value returned is `>200` or `<199`. You can use this to display an alert box or something similar to guide the user to place his finger on the camera lens.
+In the `imageProcessing.java`, in the `decodeYUV420SPtoRedAvg()` method, we calculate the average value of the pixels of the red color. Doing a small experiment, I found out that when the user has his finger placed on the camera lens, the average has a value of >200. In other case, the average value is <200. thus, in the `HeartRateActivity` you can add an if statement after the call of the `decodeYUV420SPtoRedAvg()`, to find wether the value returned is >200 or <199. You can use this to display an alert box or something similar to guide the user to place his finger on the camera lens.
 
 **Aug 29, 2013 #25 mo.extentia**
 ***
@@ -181,30 +181,27 @@ Hi, I have seen that the app works fine if the surrounding light is good, but in
 
 **Jan 6, 2015 #35 anish.vilayil.s**
 ***
-`I couldn't understand the concept of Image Processing used here.?
+I couldn't understand the concept of Image Processing used here.?
 What is `YUV420SP`..? Is it a video format.?
 
 **Jan 6, 2015 #36 anish.vilayil.s**
 ***
-`Suppose an `averageArray` value is getting and like you said it's `69` or maybe any value.... It's for 10's .? Is it.? How we can convert it into minute.? Beats per minute`
+Suppose an `averageArray` value is getting and like you said it's 69 or maybe any value.... It's for 10's .? Is it.? How we can convert it into minute.? Beats per minute
 
 **Jan 25, 2015 #38 nayaka.ravikumar**
 ***
-`Hi phishman, your application is working fine but can you please change algorithm, which can be like Heart rate. Your application retrieving each heart rate value every `10 seconds` but Heart rate application is calculating average heart rate value with in `10 seconds`. thanks in advance.
-`
+Hi phishman, your application is working fine but can you please change algorithm, which can be like Heart rate. Your application retrieving each heart rate value every 10 seconds but Heart rate application is calculating average heart rate value with in 10 seconds. thanks in advance.
 
 **Jan 27, 2015 Project Member #39 phishman3579 via email**
 ***
 nayaka.ravikumar,
 
-The code is completely open sourced, feel free to fork the code and change
-the algorithm to be whatever you'd like.
+The code is completely open sourced, feel free to fork the code and change the algorithm to be whatever you'd like.
 
 **Jan 27, 2015 Project Member #40 phishman3579 via email**
 ***
 anish.vilayil.s,
 
-It's a simple change; look at like `172` here.. the reference to `10` is the
-signal.
+It's a simple change; look at like 172 here.. the reference to 10 is the signal.
 
     https://code.google.com/p/android-heart-rate-monitor/source/browse/src/com/jwetherell/heart_rate_monitor/HeartRateMonitor.java#172
