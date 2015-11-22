@@ -51,6 +51,7 @@ the array dosent have any values right !!!`
 `averageArray is updated each time you go through the code keeping the 4 latest averages.`
 
 `Initially:`
+
     averageArray[0] = 0
     averageArray[1] = 0
     averageArray[2] = 0
@@ -58,6 +59,7 @@ the array dosent have any values right !!!`
     averageArray[4] = 0
 
 `First time through, let's say the average is 68`
+
     averageArray[0] = 68
     averageArray[1] = 0
     averageArray[2] = 0
@@ -65,6 +67,7 @@ the array dosent have any values right !!!`
     averageArray[4] = 0
 
 `Second time through, let's say the average is 72`
+
     averageArray[0] = 68
     averageArray[1] = 72
     averageArray[2] = 0
@@ -72,6 +75,7 @@ the array dosent have any values right !!!`
     averageArray[4] = 0
 
 `Second time through, average is 65`
+
     averageArray[0] = 68
     averageArray[1] = 72
     averageArray[2] = 65
@@ -79,6 +83,7 @@ the array dosent have any values right !!!`
     averageArray[4] = 0
 
 `Third time through, the average is 71`
+
     averageArray[0] = 68
     averageArray[1] = 72
     averageArray[2] = 65
@@ -86,6 +91,7 @@ the array dosent have any values right !!!`
     averageArray[4] = 0
 
 `Fourth time through, the average is 67`
+
     averageArray[0] = 68
     averageArray[1] = 72
     averageArray[2] = 65
@@ -93,6 +99,7 @@ the array dosent have any values right !!!`
     averageArray[4] = 67
 
 `Fifth time through; the average is 69, so I use the zero-th index.`
+
     averageArray[0] = 69
     averageArray[1] = 72
     averageArray[2] = 65
@@ -106,17 +113,19 @@ thank u so much phishman`
 
 **Oct 9, 2012 #11 eng.moh_sal_91@hotmail.com**
 ***
-`hi,how are you can you tell me why you are using 
-greenBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.green_icon);
-        redBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.red_icon);
-    green_icon and red_icon ,also can you provide me with this icon because they are not found in source code ,,all thanks to you`
+`hi,how are you can you tell me why you are using`
+
+    greenBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.green_icon);
+    redBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.red_icon);
+
+`green_icon and red_icon, also can you provide me with this icon because they are not found in source code, all thanks to you`
 
 **Oct 9, 2012 Project Member #12 phishman3579**
 ***
-`They are located in res/drawable-mdpi folder of the source code.
+`They are located in res/drawable-mdpi folder of the source code.`
 
-https://code.google.com/p/android-heart-rate-monitor/source/browse/#svn%2Ftrunk%2Fres%2Fdrawable-mdpi
-`
+    https://code.google.com/p/android-heart-rate-monitor/source/browse/#svn%2Ftrunk%2Fres%2Fdrawable-mdpi
+
 
 **Oct 9, 2012 #13 eng.moh_sal_91@hotmail.com**
 ***
@@ -140,24 +149,26 @@ https://code.google.com/p/android-heart-rate-monitor/source/browse/#svn%2Ftrunk%
 
 **Jun 12, 2013 #19 PhedonRousou**
 ***
-`I was wondering how can I extract the green values instead of the red values. In some papers that I have been reading, they say that the green values have less noise than any other color. Thus, I would like to give it a shot with the green color. 
+`I was wondering how can I extract the green values instead of the red values. In some papers that I have been reading, they say that the green values have less noise than any other color. Thus, I would like to give it a shot with the green color.`
 
-In the "imageProcessing.java", in the decodeYUV420SPtoRedSum() method, there is this line of code:
-                int red = (pixel >> 16) & 0xff;
-I suppose this extracts the red value.
-How can I extract the green value?
-`
+`In the "imageProcessing.java", in the decodeYUV420SPtoRedSum() method, there is this line of code:`
+
+    int red = (pixel >> 16) & 0xff;
+
+`I suppose this extracts the red value.
+How can I extract the green value?`
 
 **Jun 15, 2013 Project Member #20 phishman3579**
 ***
-`You can try:
-int green = (pixel >>  8) & 0xff;
-`
+`You can try:`
+
+    int green = (pixel >>  8) & 0xff;
+
 
 **Jul 1, 2013 #21 PhedonRousou**
 ***
-`How can I detect whether the user's finger is placed on the camera or not? Can I somehow know that? FOr example, if the average of the red pixels are not greater than a specific number-threshold, then it means that the user's finger is not placed on the camera... Is it possible to do something like that or is there any easiest way? 
-It would be a good addition to the project if we can do that.`
+`How can I detect whether the user's finger is placed on the camera or not? Can I somehow know that? FOr example, if the average of the red pixels are not greater than a specific number-threshold, then it means that the user's finger is not placed on the camera... Is it possible to do something like that or is there any easiest way?`
+`It would be a good addition to the project if we can do that.`
 
 **Jul 7, 2013 #22 PhedonRousou**
 ***
@@ -166,7 +177,7 @@ In the imageProcessing.java, in the decodeYUV420SPtoRedAvg() method, we calculat
 
 **Aug 29, 2013 #25 mo.extentia**
 ***
-`Hi , I have seen that the app works fine if the surrounding light is good , but in dim light it does not give correct output like other leading apps. `
+`Hi, I have seen that the app works fine if the surrounding light is good, but in dim light it does not give correct output like other leading apps. `
 
 **Jan 6, 2015 #35 anish.vilayil.s**
 ***
@@ -179,7 +190,7 @@ What is YUV420SP..? Is  it a video format.?`
 
 **Jan 25, 2015 #38 nayaka.ravikumar**
 ***
-`Hi phishman, your application is working fine but can you please change algorithm, which can be like Heart rate(Google Play Store link : https://play.google.com/store/apps/details?id=si.modula.android.instantheartrate). Your application retrieving each heart rate value every 10 seconds but Heart rate application is calculating average heart rate value with in 10 seconds. thanks in advance.
+`Hi phishman, your application is working fine but can you please change algorithm, which can be like Heart rate. Your application retrieving each heart rate value every 10 seconds but Heart rate application is calculating average heart rate value with in 10 seconds. thanks in advance.
 `
 
 **Jan 27, 2015 Project Member #39 phishman3579 via email**
@@ -194,6 +205,6 @@ the algorithm to be whatever you'd like.`
 `anish.vilayil.s,
 
 It's a simple change; look at like 172 here.. the reference to 10 is the
-signal.
-https://code.google.com/p/android-heart-rate-monitor/source/browse/src/com/jwetherell/heart_rate_monitor/HeartRateMonitor.java#172
-`
+signal.`
+
+    https://code.google.com/p/android-heart-rate-monitor/source/browse/src/com/jwetherell/heart_rate_monitor/HeartRateMonitor.java#172
